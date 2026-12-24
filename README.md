@@ -3,8 +3,11 @@
   <p>
     <strong>繁體中文</strong> | <a href="./README.en.md">English</a>
   </p>
-       專為 **Adobe Illustrator ➔ After Effects** 動態設計（Motion Design）打造的一站式自動化腳本工具組（`.jsx`）。  
+# 專為 **Adobe Illustrator ➔ After Effects** 動態設計（Motion Design）打造的一站式自動化腳本工具組（`.jsx`）。  
 從「一團亂的向量原始稿」到「完美分層、命名清晰、零重名進 AE 開動」，將原本繁瑣耗時的 30 分鐘前置拆件作業縮短至 **3 分鐘內完成**！
+
+## 🎬 Demo 演示
+skyflow-demo.gif
 
 </div>
 
