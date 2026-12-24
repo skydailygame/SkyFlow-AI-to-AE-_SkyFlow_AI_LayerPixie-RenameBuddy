@@ -71,7 +71,7 @@
 
 如果你覺得 **SKYFLOW** 幫你省下了不少時間，歡迎透過下方傳送門請我喝杯咖啡，支持工具持續更新！
 
-* **贊助與個人傳送門**：https://portaly.cc/SkyDailyGame
+* **贊助與個人傳送門**：https://portaly.cc/SkyDailyGame/support
 
 ---
 
