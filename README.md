@@ -7,7 +7,7 @@
 從「一團亂的向量原始稿」到「完美分層、命名清晰、零重名進 AE 開動」，將原本繁瑣耗時的 30 分鐘前置拆件作業縮短至 **3 分鐘內完成**！
 
 ## 🎬 Demo 演示
-skyflow-demo.gif
+![SkyFlow Demo](assets/skyflow-demo.gif)
 
 </div>
 
