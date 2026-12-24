@@ -1,7 +1,12 @@
-# 🚀 SkyFlow | AI to AE 自動化工作流工具組
+<div align="center">
+  <h1>🚀 SkyFlow | AI to AE 自動化工作流工具組</h1>
+  <p>
+    <strong>繁體中文</strong> | <a href="./README.en.md">English</a>
+  </p>
+       專為 **Adobe Illustrator ➔ After Effects** 動態設計（Motion Design）打造的一站式自動化腳本工具組（`.jsx`）。  
+從「一團亂的向量原始稿」到「完美分層、命名清晰、零重名進 AE 開動」，將原本繁瑣耗時的 30 分鐘前置拆件作業縮短至 **3 分鐘內完成**！
 
-專為 **Adobe Illustrator ➔ After Effects** 動態設計（Motion Design）打造的一站式自動化腳本工具組（`.jsx`）。
-從「一團亂的向量原始稿」到「完美分層、命名清晰、零重名進 AE 開動」，將原本繁瑣耗時的 30 分鐘前置拆件作業縮短至 3 分鐘內完成！
+</div>
 
 ---
 
@@ -29,7 +34,7 @@
 
 ## ⚡ 標準工作流（Workflow）
 
-text
+```text
 [1. 整理原始稿] ──▶ 將要一起連動的零件群組（遮色片自動保護）
        │
        ▼
@@ -40,13 +45,14 @@ text
        │
        ▼
 [4. 匯入 AE]    ──▶ 選擇 Composition - Retain Layer Sizes，零失誤直接開始做動畫！
+```
 
 ---
 
 ## 📥 安裝與快速啟動
 
 1. 點擊右上角 **`Code` ➔ `Download ZIP`** 下載整包工具組（或單獨下載 .jsx 檔案）。
-2. **推薦安裝路徑（一勞永逸）**：
+2. **推薦安裝路徑（一勞永逸）**：  
    將兩個 .jsx 檔案放入 Adobe Illustrator 安裝目錄的指令碼資料夾中：
    * **Windows**(參考路徑)：`C:\Program Files\Adobe\Adobe Illustrator [年份]\Presets\zh_TW\指令碼\`
    * **macOS**(參考路徑)：`/Applications/Adobe Illustrator [年份]/Presets.localized/zh_TW/指令碼/`
@@ -60,10 +66,17 @@ text
 * **搭配軟體**：Adobe After Effects（建議匯入時選擇 `Retain Layer Sizes`）
 
 ---
-☕ 支持作者
 
-如果你覺得 SKYFLOW 幫你省下了不少時間，歡迎透過下方傳送門請我喝杯咖啡，支持工具持續更新！
+## ☕ 支持作者
 
-• 贊助與個人傳送門：https://portaly.cc/SkyDailyGame
+如果你覺得 **SKYFLOW** 幫你省下了不少時間，歡迎透過下方傳送門請我喝杯咖啡，支持工具持續更新！
+
+* **贊助與個人傳送門**：[portaly.cc/SkyDailyGame](https://portaly.cc)
+
+---
+
+<div align="center">
 
 **DESIGNED BY SKYDAILYGAME**
+
+</div>
