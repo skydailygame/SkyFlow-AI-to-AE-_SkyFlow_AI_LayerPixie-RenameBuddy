@@ -72,7 +72,7 @@ Turn messy vector artwork into cleanly separated, properly named, duplicate-free
 
 If **SkyFlow** saved you time on your motion design workflow, consider buying me a coffee to support ongoing updates and new tools!
 
-* **Creator Portal & Tip Jar:** [portaly.cc/SkyDailyGame](https://portaly.cc)
+* **Creator Portal & Tip Jar:**https://portaly.cc/SkyDailyGame
 
 ---
 
